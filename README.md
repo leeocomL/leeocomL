@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="Banner animado de redes neurais estocásticas - leeocomL" width="100%" />
 </p>
 
 <h2 align="center">Olá 👋 Eu sou o Léo</h2>
@@ -9,7 +9,7 @@
 <table>
   <tr>
     <td align="center" width="210">
-      <img src="./assets/brain.png" width="180" alt="Cérebro e redes neurais" />
+      <img src="./assets/brain.svg" width="185" alt="Cérebro animado com disparos neurais" />
     </td>
     <td>
       <p><strong>E aí! Eu sou o Leonardo Alves</strong></p>
@@ -50,7 +50,7 @@
       </ul>
     </td>
     <td align="center" width="210">
-      <img src="./assets/laptop.png" width="175" alt="Setup Dev" />
+      <img src="./assets/laptop.svg" width="180" alt="Notebook animado com código" />
     </td>
   </tr>
 </table>
@@ -70,5 +70,9 @@
 ### 🔗 Contribuições
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leeocomL&theme=midnight_purple" alt="Gráfico de contribuições de leeocomL" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leeocomL/leeocomL/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leeocomL/leeocomL/output/github-snake.svg" />
+    <img alt="Animação da cobrinha nas contribuições do GitHub" src="https://raw.githubusercontent.com/leeocomL/leeocomL/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </p>

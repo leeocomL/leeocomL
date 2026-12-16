@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" role="img" aria-label="Notebook de desenvolvimento com código animado">
+  <defs>
+    <radialGradient id="screenAura" cx="50%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#3b0764" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="lidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#241142"/>
+      <stop offset="100%" stop-color="#130826"/>
+    </linearGradient>
+
+    <linearGradient id="baseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#160a2e"/>
+    </linearGradient>
+
+    <filter id="codeGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .float-laptop { animation: floatY 5s ease-in-out infinite; }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50%      { transform: translateY(-5.5px); }
+      }
+
+      .aura-pulse { animation: auraBreath 4s ease-in-out infinite; }
+      @keyframes auraBreath {
+        0%, 100% { opacity: 0.78; }
+        50%      { opacity: 1; }
+      }
+
+      .code-line {
+        transform-box: fill-box;
+        transform-origin: left center;
+      }
+      .cl1 { animation: typeLine 5.5s ease-out infinite; }
+      .cl2 { animation: typeLine 5.5s ease-out infinite -0.6s; }
+      .cl3 { animation: typeLine 5.5s ease-out infinite -1.2s; }
+      .cl4 { animation: typeLine 5.5s ease-out infinite -1.8s; }
+      .cl5 { animation: typeLine 5.5s ease-out infinite -2.4s; }
+      .cl6 { animation: typeLine 5.5s ease-out infinite -3.0s; }
+      .cl7 { animation: typeLine 5.5s ease-out infinite -3.6s; }
+
+      @keyframes typeLine {
+        0%        { transform: scaleX(0.05); opacity: 0.2; }
+        18%, 85%  { transform: scaleX(1);    opacity: 1; }
+        95%, 100% { transform: scaleX(0.05); opacity: 0.2; }
+      }
+
+      .cursor-term { animation: blink 1s steps(2, start) infinite; }
+      @keyframes blink {
+        0%, 49%   { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      .glyph-a { animation: driftA 4.2s ease-in-out infinite; }
+      .glyph-b { animation: driftB 5.1s ease-in-out infinite -1.5s; }
+      .glyph-c { animation: driftA 4.7s ease-in-out infinite -2.8s; }
+      @keyframes driftA {
+        0%, 100% { transform: translateY(0px); opacity: 0.5; }
+        50%      { transform: translateY(-7px); opacity: 0.95; }
+      }
+      @keyframes driftB {
+        0%, 100% { transform: translateY(0px); opacity: 0.45; }
+        50%      { transform: translateY(-8px); opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  <!-- Breathing Ambient Screen Aura -->
+  <circle class="aura-pulse" cx="130" cy="126" r="112" fill="url(#screenAura)"/>
+
+  <!-- Floating Code Glyphs -->
+  <g font-family="ui-monospace, Consolas, monospace" font-weight="700" fill="#c084fc" filter="url(#codeGlow)">
+    <text class="glyph-a" x="34" y="64" font-size="14">{ }</text>
+    <text class="glyph-b" x="206" y="56" font-size="13">/&gt;</text>
+    <text class="glyph-c" x="216" y="138" font-size="15">λ</text>
+  </g>
+
+  <!-- Floating Developer Laptop -->
+  <g class="float-laptop">
+    <!-- Subtle Drop Shadow -->
+    <ellipse cx="130" cy="212" rx="84" ry="12" fill="#05020a" opacity="0.55"/>
+
+    <!-- Lid / Display Outer Frame -->
+    <rect x="46" y="52" width="168" height="106" rx="8" ry="8" fill="url(#lidGrad)" stroke="#f3e8ff" stroke-width="2.4"/>
+
+    <!-- Inner Screen -->
+    <rect x="54" y="60" width="152" height="90" rx="4" ry="4" fill="#090512" stroke="#4c1d95" stroke-width="1"/>
+
+    <!-- Window Top Bar + Dots -->
+    <rect x="54" y="60" width="152" height="13" rx="3" ry="3" fill="#170a2e"/>
+    <circle cx="63" cy="66.5" r="2.2" fill="#6d28d9"/>
+    <circle cx="71" cy="66.5" r="2.2" fill="#9333ea"/>
+    <circle cx="79" cy="66.5" r="2.2" fill="#c084fc"/>
+
+    <!-- Mini Sidebar Explorer -->
+    <rect x="58" y="77" width="24" height="68" rx="2" fill="#120824"/>
+    <rect x="61" y="82" width="16" height="2.5" rx="1" fill="#5b21b6"/>
+    <rect x="61" y="88" width="12" height="2.5" rx="1" fill="#7c3aed"/>
+    <rect x="64" y="94" width="14" height="2.5" rx="1" fill="#4c1d95"/>
+    <rect x="64" y="100" width="10" height="2.5" rx="1" fill="#6d28d9"/>
+    <rect x="61" y="106" width="15" height="2.5" rx="1" fill="#5b21b6"/>
+
+    <!-- Animated Syntax Code Lines -->
+    <g filter="url(#codeGlow)">
+      <rect class="code-line cl1" x="89" y="81" width="68" height="3.5" rx="1.5" fill="#c084fc"/>
+      <rect class="code-line cl2" x="96" y="90" width="88" height="3.5" rx="1.5" fill="#e9d5ff"/>
+      <rect class="code-line cl3" x="96" y="99" width="56" height="3.5" rx="1.5" fill="#8b5cf6"/>
+      <rect class="code-line cl4" x="104" y="108" width="82" height="3.5" rx="1.5" fill="#c4b5fd"/>
+      <rect class="code-line cl5" x="104" y="117" width="62" height="3.5" rx="1.5" fill="#a855f7"/>
+      <rect class="code-line cl6" x="96" y="126" width="76" height="3.5" rx="1.5" fill="#e9d5ff"/>
+      <rect class="code-line cl7" x="89" y="135" width="42" height="3.5" rx="1.5" fill="#c084fc"/>
+      <!-- Blinking Cursor -->
+      <rect class="cursor-term" x="135" y="133.5" width="5" height="7" rx="1" fill="#f5f3ff"/>
+    </g>
+
+    <!-- Hinge -->
+    <rect x="100" y="157" width="60" height="4" rx="2" fill="#4c1d95"/>
+
+    <!-- Keyboard Deck (Perspective Trapezoid) -->
+    <polygon points="46,161 214,161 236,196 24,196" fill="url(#baseGrad)" stroke="#f3e8ff" stroke-width="2.3" stroke-linejoin="round"/>
+
+    <!-- Keyboard Keys Silhouette -->
+    <g fill="#120826" stroke="#7c3aed" stroke-width="0.9" stroke-opacity="0.75">
+      <polygon points="54,166 206,166 214,182 46,182"/>
+      <line x1="52" y1="171.5" x2="208" y2="171.5" stroke="#5b21b6" stroke-width="1"/>
+      <line x1="49" y1="176.5" x2="211" y2="176.5" stroke="#5b21b6" stroke-width="1"/>
+    </g>
+
+    <!-- Trackpad -->
+    <polygon points="108,185 152,185 156,193 104,193" fill="#170a2e" stroke="#a78bfa" stroke-width="1.1"/>
+
+    <!-- Front Lip -->
+    <path d="M 24 196 L 236 196 L 232 203 C 231 205, 228 206, 225 206 L 35 206 C 32 206, 29 205, 28 203 Z"
+          fill="#1b0b33" stroke="#e9d5ff" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Front notch -->
+    <rect x="114" y="197" width="32" height="3" rx="1.5" fill="#a855f7" opacity="0.8"/>
+  </g>
+</svg>
