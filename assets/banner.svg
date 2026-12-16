@@ -264,10 +264,9 @@
 
     <rect x="315" y="130" width="270" height="2" rx="1" fill="url(#dividerGrad)"/>
 
-    <text x="444" y="158" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#d8b4fe">
-      &gt; ia na ufj · redes neurais · neurônios estocásticos
+    <text x="450" y="158" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#d8b4fe">
+      &gt; ia na ufj · redes neurais · neurônios estocásticos<tspan class="cursor-blink" fill="#c084fc"> ▌</tspan>
     </text>
-    <rect class="cursor-blink" x="653" y="146" width="8" height="15" rx="1.5" fill="#c084fc"/>
   </g>
 
   <!-- Subtle outer frame -->
