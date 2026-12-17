@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" alt="Banner pixel art de leeocomL" width="100%" />
 </p>
 
-<h2 align="center">E aí, eu sou o Léo</h2>
+<h2 align="center">eaii, tudo bem?</h2>
 
 ### Sobre mim
 
