@@ -9,7 +9,7 @@
 <table>
   <tr>
     <td align="center" width="175">
-      <img src="./assets/espeon.gif" width="145" alt="Espeon em pixel art animado" />
+      <img src="./assets/lugia.gif" width="155" alt="Lugia em pixel art animado" />
     </td>
     <td>
       <p>Sou o Leonardo Alves, estudante de Inteligência Artificial na UFJ, em Jataí (GO).</p>
