@@ -50,7 +50,7 @@
   <rect x="20" y="176" width="640" height="4" fill="#21262d" />
   <rect x="36" y="180" width="608" height="4" fill="#161b22" />
   <rect x="248" y="176" width="144" height="4" fill="#2b193d">
-    <animate attributeName="fill" values="#21152f;#21152f;#581c87;#21152f;#21152f" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#2b193d;#2b193d;#7e22ce;#2b193d;#2b193d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
 
   <rect x="116" y="172" width="2" height="4" fill="#2d333b" />
@@ -70,7 +70,7 @@
   <rect x="34" y="110" width="90" height="28" fill="#3b261d" />
   <rect x="34" y="110" width="90" height="2" fill="#694636" />
   <rect x="34" y="136" width="90" height="2" fill="#271812" />
-  <text x="42" y="128" class="sign">streak: 1d</text>
+  <text x="42" y="128" class="sign">streak: 3d</text>
 
   <g>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0" keyTimes="0;0.5;1" dur="2.4s" repeatCount="indefinite" />
@@ -100,7 +100,7 @@
   <rect x="172" y="130" width="8" height="4" fill="#b5795a" />
   <rect x="168" y="114" width="16" height="16" fill="#d49a7a" />
   <rect x="178" y="116" width="6" height="14" fill="#eab696">
-    <animate attributeName="fill" values="#eab696;#eab696;#f5d0a9;#eab696;#eab696" keyTimes="0;0.44;0.50;0.70;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#eab696;#eab696;#fde68a;#eab696;#eab696" keyTimes="0;0.44;0.50;0.70;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
 
   <!-- Cabelo cacheado -->
@@ -144,39 +144,39 @@
   <rect x="300" y="152" width="40" height="8" fill="#573a2d" />
 
   <rect x="276" y="168" width="12" height="8" fill="#30363d">
-    <animate attributeName="fill" values="#30363d;#30363d;#6e36a8;#30363d;#30363d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#30363d;#30363d;#a855f7;#30363d;#30363d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
   <rect x="294" y="170" width="14" height="6" fill="#484f58">
-    <animate attributeName="fill" values="#484f58;#484f58;#a855f7;#484f58;#484f58" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#484f58;#484f58;#c084fc;#484f58;#484f58" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
   <rect x="314" y="168" width="12" height="8" fill="#30363d">
-    <animate attributeName="fill" values="#30363d;#30363d;#6e36a8;#30363d;#30363d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#30363d;#30363d;#a855f7;#30363d;#30363d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
   <rect x="332" y="170" width="14" height="6" fill="#484f58">
-    <animate attributeName="fill" values="#484f58;#484f58;#a855f7;#484f58;#484f58" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#484f58;#484f58;#c084fc;#484f58;#484f58" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
   <rect x="352" y="168" width="12" height="8" fill="#30363d">
-    <animate attributeName="fill" values="#30363d;#30363d;#6e36a8;#30363d;#30363d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#30363d;#30363d;#a855f7;#30363d;#30363d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
 
   <rect x="300" y="124" width="40" height="28" fill="#6e36a8">
-    <animate attributeName="y" values="130;126;132;128;108;122;130" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
-    <animate attributeName="height" values="22;26;20;24;44;30;22" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="y" values="124;118;126;122;96;112;124" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="height" values="28;34;26;30;56;40;28" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
   <rect x="306" y="114" width="28" height="38" fill="#a855f7">
-    <animate attributeName="y" values="124;118;126;122;100;114;124" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
-    <animate attributeName="height" values="28;34;26;30;52;38;28" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="y" values="114;106;118;112;84;102;114" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="height" values="38;46;34;40;68;50;38" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
   <rect x="312" y="126" width="16" height="26" fill="#ec4899">
-    <animate attributeName="y" values="134;130;136;132;116;128;134" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
-    <animate attributeName="height" values="18;22;16;20;36;24;18" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="y" values="126;120;128;124;100;116;126" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="height" values="26;32;24;28;52;36;26" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
   <rect x="316" y="136" width="8" height="16" fill="#fde68a">
-    <animate attributeName="y" values="142;138;142;140;130;136;142" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
-    <animate attributeName="height" values="10;14;10;12;22;16;10" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="y" values="136;130;138;134;116;128;136" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="height" values="16;22;14;18;36;24;16" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
   </rect>
 
-  <g opacity="0.85">
+  <g opacity="1">
     <rect x="316" y="100" width="4" height="4" fill="#f0abfc">
       <animate attributeName="y" values="104;26" dur="2.6s" repeatCount="indefinite" />
       <animate attributeName="x" values="316;324;312;322;314" dur="2.6s" repeatCount="indefinite" />
@@ -189,15 +189,15 @@
     </rect>
   </g>
 
-  <text x="348" y="132" class="hash">#c59e437 · feat: switch profile README…
-    <animate attributeName="y" values="132;28" dur="5.0s" begin="0s" repeatCount="indefinite" />
-    <animate attributeName="x" values="348;354;346;352" dur="5.0s" begin="0s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.80;1" dur="5.0s" begin="0s" repeatCount="indefinite" />
+  <text x="348" y="132" class="hash">#2b076c3 · feat: add animated pixel-ar…
+    <animate attributeName="y" values="132;28" dur="4.4s" begin="0s" repeatCount="indefinite" />
+    <animate attributeName="x" values="348;354;346;352" dur="4.4s" begin="0s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.80;1" dur="4.4s" begin="0s" repeatCount="indefinite" />
   </text>
-  <text x="356" y="138" class="meta">#2b9eda6 · fix: prevent terminal curso…
-    <animate attributeName="y" values="138;34" dur="5.0s" begin="2.5s" repeatCount="indefinite" />
-    <animate attributeName="x" values="356;350;358;352" dur="5.0s" begin="2.5s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.80;1" dur="5.0s" begin="2.5s" repeatCount="indefinite" />
+  <text x="356" y="138" class="meta">#c59e437 · feat: switch profile README…
+    <animate attributeName="y" values="138;34" dur="4.4s" begin="2.2s" repeatCount="indefinite" />
+    <animate attributeName="x" values="356;350;358;352" dur="4.4s" begin="2.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.80;1" dur="4.4s" begin="2.2s" repeatCount="indefinite" />
   </text>
 
   <!-- ==================== GATO DORMINDO NO TAPETINHO ==================== -->
