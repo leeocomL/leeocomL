@@ -73,9 +73,5 @@
 ### Contribuições
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leeocomL/leeocomL/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leeocomL/leeocomL/output/github-snake.svg" />
-    <img alt="Animação da cobrinha nas contribuições do GitHub" src="https://raw.githubusercontent.com/leeocomL/leeocomL/output/github-snake-dark.svg" width="100%" />
-  </picture>
+  <img src="./acampamento.svg" width="100%" alt="Acampamento de commits" />
 </p>

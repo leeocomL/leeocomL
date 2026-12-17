@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 210" width="100%" shape-rendering="crispEdges">
+  <style>
+    .sign { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; fill: #e2b887; }
+    .hash { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #d8b4fe; }
+    .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; fill: #8b949e; }
+    .zzz  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9px; fill: #8b949e; }
+  </style>
+
+  <!-- ==================== CÉU: ESTRELAS & CONSTELAÇÃO SINÁPTICA ==================== -->
+  <rect x="44" y="24" width="2" height="2" fill="#484f58">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite" />
+  </rect>
+  <rect x="132" y="36" width="4" height="4" fill="#6e36a8">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.2s" repeatCount="indefinite" />
+  </rect>
+  <rect x="228" y="18" width="2" height="2" fill="#8b949e">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.7s" repeatCount="indefinite" />
+  </rect>
+  <rect x="418" y="26" width="2" height="2" fill="#6e36a8">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="3.6s" repeatCount="indefinite" />
+  </rect>
+  <rect x="636" y="30" width="4" height="4" fill="#484f58">
+    <animate attributeName="opacity" values="0.3;0.8;0.3" dur="3.9s" repeatCount="indefinite" />
+  </rect>
+
+  <g>
+    <rect x="492" y="48" width="4" height="4" fill="#4c2882">
+      <animate attributeName="fill" values="#4c2882;#e879f9;#4c2882;#4c2882" keyTimes="0;0.15;0.35;1" dur="5.0s" repeatCount="indefinite" />
+    </rect>
+    <rect x="548" y="30" width="4" height="4" fill="#4c2882">
+      <animate attributeName="fill" values="#4c2882;#4c2882;#e879f9;#4c2882;#4c2882" keyTimes="0;0.25;0.40;0.60;1" dur="5.0s" repeatCount="indefinite" />
+    </rect>
+    <rect x="606" y="44" width="4" height="4" fill="#4c2882">
+      <animate attributeName="fill" values="#4c2882;#4c2882;#e879f9;#4c2882" keyTimes="0;0.50;0.68;1" dur="5.0s" repeatCount="indefinite" />
+    </rect>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.85;0.85;0;0" keyTimes="0;0.20;0.55;0.75;1" dur="5.0s" repeatCount="indefinite" />
+      <rect x="500" y="46" width="6" height="2" fill="#a855f7" />
+      <rect x="512" y="42" width="6" height="2" fill="#a855f7" />
+      <rect x="524" y="38" width="6" height="2" fill="#a855f7" />
+      <rect x="536" y="34" width="8" height="2" fill="#a855f7" />
+      <rect x="558" y="32" width="8" height="2" fill="#a855f7" />
+      <rect x="572" y="36" width="8" height="2" fill="#a855f7" />
+      <rect x="586" y="40" width="8" height="2" fill="#a855f7" />
+      <rect x="598" y="42" width="6" height="2" fill="#a855f7" />
+    </g>
+  </g>
+
+  <!-- ==================== CHÃO, GRAMA E COGUMELOS ==================== -->
+  <rect x="20" y="176" width="640" height="4" fill="#21262d" />
+  <rect x="36" y="180" width="608" height="4" fill="#161b22" />
+  <rect x="248" y="176" width="144" height="4" fill="#2b193d">
+    <animate attributeName="fill" values="#21152f;#21152f;#581c87;#21152f;#21152f" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+
+  <rect x="116" y="172" width="2" height="4" fill="#2d333b" />
+  <rect x="120" y="170" width="2" height="6" fill="#30363d" />
+  <rect x="244" y="172" width="2" height="4" fill="#3b1d5e" />
+  <rect x="248" y="170" width="2" height="6" fill="#4c2882" />
+
+  <rect x="568" y="168" width="4" height="8" fill="#6e7681" />
+  <rect x="564" y="162" width="12" height="6" fill="#6e36a8" />
+  <rect x="566" y="160" width="8" height="2" fill="#a855f7" />
+  <rect x="582" y="170" width="4" height="6" fill="#6e7681" />
+  <rect x="580" y="166" width="8" height="4" fill="#a855f7" />
+
+  <!-- ==================== PLAQUINHA DE MADEIRA + PASSARINHO ==================== -->
+  <rect x="74" y="138" width="8" height="38" fill="#3b261d" />
+  <rect x="74" y="138" width="4" height="38" fill="#4f3428" />
+  <rect x="34" y="110" width="90" height="28" fill="#3b261d" />
+  <rect x="34" y="110" width="90" height="2" fill="#694636" />
+  <rect x="34" y="136" width="90" height="2" fill="#271812" />
+  <text x="42" y="128" class="sign">streak: 1d</text>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0" keyTimes="0;0.5;1" dur="2.4s" repeatCount="indefinite" />
+    <rect x="50" y="100" width="10" height="8" fill="#8b6f5c" />
+    <rect x="52" y="96" width="8" height="4" fill="#a68872" />
+    <rect x="60" y="98" width="4" height="2" fill="#e2b887" />
+    <rect x="46" y="104" width="4" height="4" fill="#5c473a" />
+    <rect x="52" y="108" width="2" height="2" fill="#8b949e" />
+    <rect x="56" y="108" width="2" height="2" fill="#8b949e" />
+  </g>
+
+  <!-- ==================== TRONCO & PERSONAGEM (CABELO CACHEADO + ÓCULOS) ==================== -->
+  <rect x="148" y="156" width="46" height="20" fill="#3b261d" />
+  <rect x="148" y="156" width="46" height="4" fill="#573a2d" />
+  <rect x="150" y="158" width="14" height="16" fill="#694636" />
+  <rect x="154" y="162" width="6" height="8" fill="#3b261d" />
+
+  <rect x="184" y="156" width="14" height="8" fill="#1f2937" />
+  <rect x="190" y="164" width="8" height="10" fill="#1f2937" />
+  <rect x="190" y="172" width="12" height="4" fill="#484f58" />
+  <rect x="198" y="174" width="4" height="2" fill="#c9d1d9" />
+
+  <rect x="162" y="134" width="24" height="24" fill="#2d1b4e" />
+  <rect x="164" y="134" width="18" height="22" fill="#3f266e" />
+  <rect x="158" y="134" width="8" height="12" fill="#241540" />
+
+  <rect x="172" y="130" width="8" height="4" fill="#b5795a" />
+  <rect x="168" y="114" width="16" height="16" fill="#d49a7a" />
+  <rect x="178" y="116" width="6" height="14" fill="#eab696">
+    <animate attributeName="fill" values="#eab696;#eab696;#f5d0a9;#eab696;#eab696" keyTimes="0;0.44;0.50;0.70;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Cabelo cacheado -->
+  <rect x="164" y="106" width="22" height="10" fill="#1c1427" />
+  <rect x="162" y="110" width="8" height="16" fill="#1c1427" />
+  <rect x="164" y="122" width="6" height="8" fill="#1c1427" />
+  <rect x="166" y="104" width="6" height="4" fill="#2e2040" />
+  <rect x="174" y="102" width="8" height="6" fill="#2e2040" />
+  <rect x="182" y="106" width="6" height="6" fill="#2e2040" />
+  <rect x="176" y="112" width="10" height="4" fill="#2e2040" />
+  <rect x="182" y="114" width="4" height="4" fill="#1c1427" />
+  <rect x="160" y="114" width="4" height="6" fill="#2e2040" />
+  <rect x="162" y="120" width="4" height="6" fill="#3d2b54" />
+  <rect x="168" y="108" width="4" height="4" fill="#3d2b54" />
+
+  <!-- Óculos -->
+  <rect x="172" y="120" width="12" height="2" fill="#8b949e" />
+  <rect x="176" y="120" width="6" height="6" fill="#161b22" />
+  <rect x="178" y="122" width="4" height="2" fill="#d8b4fe" />
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1; 0,0; 0,-1; 0,0" dur="1.4s" repeatCount="indefinite" />
+    <rect x="174" y="140" width="14" height="6" fill="#4f3285" />
+    <rect x="186" y="144" width="8" height="4" fill="#d49a7a" />
+  </g>
+
+  <polygon points="184,120 206,136 206,148 184,132" fill="#c084fc" opacity="0.16">
+    <animate attributeName="opacity" values="0.12;0.26;0.10;0.22;0.12" dur="1.8s" repeatCount="indefinite" />
+  </polygon>
+  <rect x="190" y="148" width="18" height="4" fill="#8b949e" />
+  <rect x="204" y="134" width="4" height="14" fill="#c9d1d9" />
+  <rect x="206" y="140" width="2" height="2" fill="#a855f7" />
+
+  <!-- ==================== FOGUEIRA CENTRAL & COMMITS ==================== -->
+  <rect x="316" y="14" width="8" height="8" fill="#f0abfc">
+    <animate attributeName="y" values="14;146;146" keyTimes="0;0.45;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.45;0.48;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+
+  <rect x="292" y="160" width="56" height="8" fill="#3b261d" />
+  <rect x="300" y="152" width="40" height="8" fill="#573a2d" />
+
+  <rect x="276" y="168" width="12" height="8" fill="#30363d">
+    <animate attributeName="fill" values="#30363d;#30363d;#6e36a8;#30363d;#30363d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+  <rect x="294" y="170" width="14" height="6" fill="#484f58">
+    <animate attributeName="fill" values="#484f58;#484f58;#a855f7;#484f58;#484f58" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+  <rect x="314" y="168" width="12" height="8" fill="#30363d">
+    <animate attributeName="fill" values="#30363d;#30363d;#6e36a8;#30363d;#30363d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+  <rect x="332" y="170" width="14" height="6" fill="#484f58">
+    <animate attributeName="fill" values="#484f58;#484f58;#a855f7;#484f58;#484f58" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+  <rect x="352" y="168" width="12" height="8" fill="#30363d">
+    <animate attributeName="fill" values="#30363d;#30363d;#6e36a8;#30363d;#30363d" keyTimes="0;0.44;0.50;0.68;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+
+  <rect x="300" y="124" width="40" height="28" fill="#6e36a8">
+    <animate attributeName="y" values="130;126;132;128;108;122;130" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="height" values="22;26;20;24;44;30;22" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+  <rect x="306" y="114" width="28" height="38" fill="#a855f7">
+    <animate attributeName="y" values="124;118;126;122;100;114;124" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="height" values="28;34;26;30;52;38;28" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+  <rect x="312" y="126" width="16" height="26" fill="#ec4899">
+    <animate attributeName="y" values="134;130;136;132;116;128;134" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="height" values="18;22;16;20;36;24;18" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+  <rect x="316" y="136" width="8" height="16" fill="#fde68a">
+    <animate attributeName="y" values="142;138;142;140;130;136;142" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="height" values="10;14;10;12;22;16;10" keyTimes="0;0.15;0.30;0.44;0.50;0.65;1" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+
+  <g opacity="0.85">
+    <rect x="316" y="100" width="4" height="4" fill="#f0abfc">
+      <animate attributeName="y" values="104;26" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="x" values="316;324;312;322;314" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0" dur="2.6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="326" y="108" width="4" height="4" fill="#fde68a">
+      <animate attributeName="y" values="110;32" dur="3.1s" begin="1.1s" repeatCount="indefinite" />
+      <animate attributeName="x" values="326;318;332;322;328" dur="3.1s" begin="1.1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0" dur="3.1s" begin="1.1s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <text x="348" y="132" class="hash">#c59e437 · feat: switch profile README…
+    <animate attributeName="y" values="132;28" dur="5.0s" begin="0s" repeatCount="indefinite" />
+    <animate attributeName="x" values="348;354;346;352" dur="5.0s" begin="0s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.80;1" dur="5.0s" begin="0s" repeatCount="indefinite" />
+  </text>
+  <text x="356" y="138" class="meta">#2b9eda6 · fix: prevent terminal curso…
+    <animate attributeName="y" values="138;34" dur="5.0s" begin="2.5s" repeatCount="indefinite" />
+    <animate attributeName="x" values="356;350;358;352" dur="5.0s" begin="2.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.80;1" dur="5.0s" begin="2.5s" repeatCount="indefinite" />
+  </text>
+
+  <!-- ==================== GATO DORMINDO NO TAPETINHO ==================== -->
+  <g>
+    <rect x="396" y="174" width="48" height="2" fill="#573a2d" />
+    <rect x="404" y="162" width="26" height="12" fill="#6e7681">
+      <animate attributeName="y" values="162;160;162" dur="3.2s" repeatCount="indefinite" />
+      <animate attributeName="height" values="12;14;12" dur="3.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="410" y="162" width="4" height="6" fill="#30363d" />
+    <rect x="418" y="162" width="4" height="6" fill="#30363d" />
+    <rect x="400" y="160" width="12" height="12" fill="#8b949e" />
+    <rect x="400" y="156" width="4" height="4" fill="#6e7681" />
+    <rect x="408" y="156" width="4" height="4" fill="#6e7681" />
+    <rect x="430" y="170" width="10" height="4" fill="#6e7681" />
+    <text x="406" y="150" class="zzz">z
+      <animate attributeName="y" values="150;134" dur="2.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0" dur="2.8s" repeatCount="indefinite" />
+    </text>
+  </g>
+</svg>

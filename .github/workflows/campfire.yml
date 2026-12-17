@@ -1,0 +1,45 @@
+name: Update Campfire SVG
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/generate_campfire.py"
+      - ".github/workflows/campfire.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-svg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate campfire SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: ${{ github.repository_owner }}
+          OUTPUT_PATH: acampamento.svg
+        run: python scripts/generate_campfire.py
+
+      - name: Commit & push if changed
+        run: |
+          if git diff --quiet acampamento.svg && [ -f acampamento.svg ]; then
+            echo "Sem alterações no SVG."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add acampamento.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update campfire svg [skip ci]"
+          git push
