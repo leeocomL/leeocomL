@@ -189,12 +189,12 @@
     </rect>
   </g>
 
-  <text x="348" y="132" class="hash">#2b076c3 · feat: add animated pixel-ar…
+  <text x="348" y="132" class="hash">#db05e9c · style: lowercase all profil…
     <animate attributeName="y" values="132;28" dur="4.4s" begin="0s" repeatCount="indefinite" />
     <animate attributeName="x" values="348;354;346;352" dur="4.4s" begin="0s" repeatCount="indefinite" />
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.80;1" dur="4.4s" begin="0s" repeatCount="indefinite" />
   </text>
-  <text x="356" y="138" class="meta">#c59e437 · feat: switch profile README…
+  <text x="356" y="138" class="meta">#338d92f · update readme
     <animate attributeName="y" values="138;34" dur="4.4s" begin="2.2s" repeatCount="indefinite" />
     <animate attributeName="x" values="356;350;358;352" dur="4.4s" begin="2.2s" repeatCount="indefinite" />
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.80;1" dur="4.4s" begin="2.2s" repeatCount="indefinite" />
