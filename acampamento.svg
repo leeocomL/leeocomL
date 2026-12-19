@@ -70,7 +70,7 @@
   <rect x="34" y="110" width="90" height="28" fill="#3b261d" />
   <rect x="34" y="110" width="90" height="2" fill="#694636" />
   <rect x="34" y="136" width="90" height="2" fill="#271812" />
-  <text x="42" y="128" class="sign">streak: 3d</text>
+  <text x="42" y="128" class="sign">streak: 0d</text>
 
   <g>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0" keyTimes="0;0.5;1" dur="2.4s" repeatCount="indefinite" />
